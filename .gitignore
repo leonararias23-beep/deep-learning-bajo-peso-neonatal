@@ -1,0 +1,54 @@
+# ─── Microdatos DANE ─────────────────────────────────────────────────────────
+# Los CSV pesan ~79 MB y ~72 MB. Por debajo del límite duro de GitHub (100 MB
+# por archivo) pero muy por encima del umbral recomendado de 50 MB, y no tiene
+# sentido versionar datos públicos descargables. Ver data/README.md para
+# obtenerlos.
+*.csv
+!data/**/*_ejemplo.csv
+
+# ─── Salidas generadas por el notebook ───────────────────────────────────────
+# Las figuras se regeneran ejecutando el notebook. Se versionan solo las que
+# quedan en docs/, porque el README las muestra.
+*.png
+!docs/**/*.png
+
+# Paquete de figuras que descarga la última celda: es un intermedio, no un
+# entregable. Su contenido ya está en docs/.
+*.zip
+
+# ─── Respaldos de trabajo ────────────────────────────────────────────────────
+*_BACKUP_*.ipynb
+*.ipynb.bak
+
+# Versión preliminar del notebook, superada por la definitiva. Se conserva en
+# local como referencia, pero no forma parte del entregable.
+FeatureSpace_BajoPeso_Simple_(1).ipynb
+
+# ─── Configuración local de herramientas ─────────────────────────────────────
+# Preferencias de esta máquina, no del proyecto.
+.claude/settings.local.json
+
+# ─── Jupyter / Colab ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+.virtual_documents/
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ─── Modelos serializados ────────────────────────────────────────────────────
+*.keras
+*.h5
+*.joblib
+*.pkl
+
+# ─── Sistema operativo / editores ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

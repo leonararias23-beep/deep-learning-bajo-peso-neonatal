@@ -1,0 +1,14 @@
+# Versiones verificadas en Google Colab (agosto 2026).
+# Colab ya trae casi todo preinstalado; en local, instalar con:
+#   pip install -r requirements.txt
+#
+# Nota: TensorFlow no soporta Python 3.13+. Usar Python 3.10-3.12.
+
+tensorflow==2.20.0
+keras==3.13.2
+xgboost==3.2.0
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
